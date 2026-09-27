@@ -10,11 +10,20 @@ layout: default
     <h1 class="name reveal reveal-1">{{ site.author.name }}</h1>
     <p class="eyebrow reveal reveal-2">{{ site.author.role }}</p>
     <p class="affiliation reveal reveal-2">{{ site.author.affiliation }} &middot; {{ site.author.location }}</p>
+
+    {%- comment -%}
+      The introduction lives in index.md's front matter (`lead` and `summary`)
+      so it can sit here, inside the band with the name, while the sections
+      below come from the page body.
+    {%- endcomment -%}
+    <div class="intro reveal reveal-3">
+      {%- if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif -%}
+      {%- if page.summary %}<p class="note">{{ page.summary }}</p>{% endif -%}
+      {% include profile-links.html %}
+    </div>
   </div>
 </section>
 
 <main class="home-content">
-  <div class="wrapper">
-    {{ content }}
-  </div>
+  {{ content }}
 </main>

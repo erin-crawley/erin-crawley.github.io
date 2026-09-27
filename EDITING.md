@@ -30,13 +30,36 @@ Open `index.md` and the first thing you see is this:
 ```
 ---
 layout: home
+lead: >-
+  I am a postdoctoral researcher in physics at Harvard University.
+summary: >-
+  Add two or three sentences here describing ...
 ---
-
-I am a postdoctoral researcher in physics at Harvard University.
 ```
 
 The fenced part is settings, not content. `layout: home` tells Jekyll which
-template to wrap this page in. Below the closing `---` is your actual writing.
+template to wrap this page in. `lead` and `summary` are the two introduction
+paragraphs that appear in the green band under your name; they live here rather
+than in the body so the template can place them inside the band. The `>-`
+means "the indented lines below are one paragraph", so you can wrap long text.
+
+Below the closing `---` are the homepage sections (Research, Publications,
+Teaching, CV). Each is a block like this:
+
+```
+<section class="home-section" id="research">
+  <div class="wrapper">
+    <h2>Research</h2>
+    <div class="body">
+      ...your paragraphs...
+    </div>
+  </div>
+</section>
+```
+
+Edit the text inside `<div class="body">`; leave the surrounding tags alone.
+Sub-topics use `<h3>`, and a publication is a `<div class="pub">` with
+`pub-title`, `pub-meta` and `pub-links` paragraphs, as in the existing example.
 
 > **Keep both `---` lines.** They aren't decoration. Delete them and Jekyll stops
 > treating the file as a page — it gets copied to the site untouched, raw text
@@ -46,8 +69,8 @@ template to wrap this page in. Below the closing `---` is your actual writing.
 
 ### Reword the homepage
 
-Edit `index.md`, below the front matter. Write normally; blank lines separate
-paragraphs.
+The introduction under your name: edit `lead` and `summary` in the front matter
+of `index.md`. The sections: edit the text inside each `<div class="body">`.
 
 ### Change your email, or add a link
 
