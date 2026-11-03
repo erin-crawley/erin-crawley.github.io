@@ -405,6 +405,39 @@ h1, h2, h3 {
 }
 .links a:hover::after { width: 100%; }
 
+/* --- CV page --------------------------------------------------------------
+   Each entry: a line with the role on the left and the date pushed right,
+   then optional detail lines and bullets. Sub-entries (projects under a
+   role) are indented.
+   -------------------------------------------------------------------------- */
+
+.prose .cv-entry { margin-top: 0.85rem; }
+.prose h3 + .cv-entry { margin-top: 0.5rem; }
+.cv-sub { padding-left: 1.25rem; }
+
+.cv-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.15rem 1.5rem;
+}
+
+.cv-role { font-weight: 500; }
+.cv-project { font-style: italic; }
+
+.cv-date {
+  color: var(--text-mute);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.cv-detail { color: var(--text-mute); font-size: 0.92rem; }
+.cv-entry ul { margin-top: 0.35rem; font-size: 0.95rem; }
+.cv-cite + .cv-cite { margin-top: 0.35rem; }
+
 /* --- footer --------------------------------------------------------------- */
 
 .site-footer {

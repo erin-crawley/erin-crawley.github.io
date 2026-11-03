@@ -116,17 +116,3 @@ summary: >-
     </div>
   </div>
 </section>
-
-<section class="home-section" id="cv">
-  <div class="wrapper">
-    <h2>CV</h2>
-    <div class="body">
-      <h3>Education</h3>
-      <p>
-        PhD in Physics, Harvard University, 2025<br>
-        BS Honors in Mathematical Physics, Queen's University, 2019
-      </p>
-      <span class="button-placeholder" aria-disabled="true">CV PDF to be added</span>
-    </div>
-  </div>
-</section>
