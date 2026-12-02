@@ -1,7 +1,7 @@
 # Layout A uses a sticky header whose links jump to sections on the homepage.
 main:
-  - title: "Research"
-    url: /#research
+  - title: "About"
+    url: /#about
   - title: "Publications"
     url: /#publications
   - title: "Teaching"
