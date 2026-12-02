@@ -1,15 +1,15 @@
 # --- site identity ----------------------------------------------------------
 
 title:       "Erin Crawley"
-tagline:     "Postdoctoral Researcher"
-description: "Erin Crawley is a postdoctoral researcher at Harvard / NTT Research working on theory-based approaches to AI safety."
-url:         "https://erin-crawley.github.io"
+tagline:     "Researcher"
+description: "Erin Crawley is a researcher at Harvard / NTT Research working on theory-based approaches to AI safety."
+url:         "https://erin-crawley.com"
 baseurl:     ""
 lang:        "en-US"
 
 author:
   name:        "Erin Crawley"
-  role:        "Postdoctoral Researcher"
+  role:        "Researcher"
   affiliation: "Harvard / NTT Research"
   location:    "Cambridge, Massachusetts"
   photo:       "/images/erin-crawley.jpg"

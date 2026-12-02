@@ -110,6 +110,27 @@ h1, h2, h3 {
 
 .wordmark:hover { color: var(--band-text); opacity: 0.8; }
 
+/* Homepage: hidden while the hero (which shows the name) is on screen,
+   faded in once the About section reaches the top. Toggled by home.html. */
+.wordmark { transition: opacity 450ms var(--ease), transform 450ms var(--ease); }
+.site-header.wordmark-hidden .wordmark {
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wordmark { transition: none; }
+}
+
+/* On the homepage, match the wider section grid so the wordmark lines up
+   with the section headings (About, Publications, ...). */
+.header-inner--wide {
+  max-width: 62rem;
+  /* Keep the nav's right edge where it sits in the normal 46rem header:
+     21.25rem right of centre. 1.75rem at <=46rem, 9.75rem at >=62rem. */
+  padding-right: max(1.75rem, min(9.75rem, 50vw - 21.25rem));
+}
+
 /* --- hero: the band continues as a colour field --------------------------- */
 
 .hero {
@@ -119,13 +140,21 @@ h1, h2, h3 {
 }
 
 .hero .portrait {
-  width: 112px;
-  height: 112px;
+  width: 144px;
+  height: 144px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid rgba(255, 255, 255, 0.16);
-  margin-bottom: 1.85rem;
+  flex-shrink: 0;
 }
+
+/* Photo and name side by side. */
+.hero .identity {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+.hero .identity .name { margin-bottom: 0; }
 
 .name {
   font-family: var(--display);
@@ -451,6 +480,13 @@ h1, h2, h3 {
   max-width: var(--measure);
   margin: 0 auto;
   padding: 0 1.75rem;
+  /* Links left, copyright right on one line; on narrow screens the
+     copyright wraps onto its own line below, left-aligned. */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
 }
 
 /* --- responsive ----------------------------------------------------------- */
@@ -464,6 +500,8 @@ h1, h2, h3 {
   html { font-size: 16px; }
   .wrapper, .header-inner, .footer-inner { padding-left: 1.25rem; padding-right: 1.25rem; }
   .hero { padding: 3rem 0 2.75rem; }
+  .hero .portrait { width: 96px; height: 96px; }
+  .hero .identity { gap: 1.1rem; }
   .content { padding: 2.5rem 0 3rem; }
   .header-inner { align-items: flex-start; flex-direction: column; gap: 0.65rem; }
   .nav { gap: 0.9rem; }
