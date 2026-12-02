@@ -35,7 +35,7 @@ permalink: /cv/
 <div class="cv-entry">
   <div class="cv-line"><span class="cv-role">Postdoctoral Researcher, Physics of AI Group</span><span class="cv-date">08/2026 – Present</span></div>
   <ul>
-    <li>Developing theoretical frameworks grounded in statistical physics to model multi-agent AI systems, with applications to AI safety, alignment, and education.</li>
+    <li>Developing theoretical frameworks grounded in statistical physics to model multi-agent AI systems, with applications to AI safety and alignment.</li>
   </ul>
 </div>
 

@@ -1,10 +1,10 @@
 ---
 layout: home
 lead: >-
-  I am a research scientist in the Physics of Intelligence Group at Harvard / NTT Research.
+  Research Scientist, Physics of Intelligence Group at Harvard / NTT Research
 
 summary: >-
-  I'm interested in applying ideas from statistical physics and dynamical systems to build useful frameworks for AI safety problems, especially for multi-agent systems and collective behaviour. 
+  I work on applying ideas from statistical physics to build useful frameworks for AI safety problems, especially for multi-agent systems and collective behaviour. 
 
 ---
 
