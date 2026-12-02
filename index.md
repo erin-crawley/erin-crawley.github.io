@@ -1,52 +1,43 @@
 ---
 layout: home
 lead: >-
-  I am a postdoctoral researcher at Harvard / NTT Research, working on
-  theory-based approaches to AI safety.
+  I am a research scientist in the Physics of Intelligence Group at Harvard / NTT Research.
+
 summary: >-
-  My background is in theoretical physics. I'm interested in multi-agent
-  alignment, recursive self-improvement, and collective behaviour, and in how
-  far ideas from statistical physics and dynamical systems can provide useful
-  frameworks for AI safety problems.
+  I'm interested in applying ideas from statistical physics and dynamical systems to build useful frameworks for AI safety problems, especially for multi-agent systems and collective behaviour. 
+
 ---
 
-<section class="home-section" id="research">
+<section class="home-section" id="about">
   <div class="wrapper">
-    <h2>Research</h2>
+    <h2>About</h2>
     <div class="body">
-      <p class="section-intro">
-        Across my research, my work has involved finding good simplified models
-        for complicated systems, and using those models to understand or design
-        how those systems behave.
-      </p>
-
-      <h3>Multi-agent AI safety</h3>
       <p>
-        In Hidenori Tanaka's Physics of AI group, I use ideas from statistical
-        physics, such as effective theories and coarse-graining, to understand
-        collective behaviour in AI systems. I study how communication and
-        information sharing shape group behaviour, how to prevent premature
-        consensus or polarization, and how to make groups robust to adversarial
-        or misaligned agents.
-      </p>
+        I earned my PhD in Physics at Harvard University in 2025 working with Andy Strominger on celestial holography, which aims to construct a theory of quantum gravity for spacetimes
+        like our own universe. I built mathematical frameworks to understand <a href="https://link.springer.com/article/10.1007/JHEP09(2021)132"> holographic duality </a> in flat spacetimes, <a href="https://link.springer.com/article/10.1007/jhep10(2022)135">connected black hole spacetimes and scattering amplitudes</a>, and <a href="https://link.springer.com/article/10.1007/JHEP09(2023)109">constructed black hole spacetimes</a> from states in a conformal field theory, so that well-understood CFT techniques can be used to study how quantum gravity modifies black holes.
 
-      <h3>Molecular computing and self-assembly</h3>
-      <p>
-        As a postdoc with Michael Brenner, I studied the theoretical limits of
-        using molecular systems to solve computational problems. We proved upper
-        bounds on when hard computational problems can be encoded and solved by
-        self-assembling molecules, and showed that equilibrium systems face severe
-        scaling limits. I also built differentiable simulations to optimize
-        self-assembly toward a target structure.
+        As a postdoctoral fellow in Michael P. Brenner's group at Harvard, I
+        studied self-assembling molecular systems and used differentiable
+        simulation for inverse design of molecules and materials. I also
+        established <a href="https://journals.aps.org/pre/abstract/10.1103/x9sw-h1rh">fundamental limits on equilibrium molecular computing</a>,
+        showing how unwanted binding between molecular components limits the
+        computations those systems can perform. A common thread across my work
+        is finding useful simplified models of complicated systems and using
+        them to understand and shape system behaviour.
       </p>
-
-      <h3>Black holes and quantum gravity</h3>
       <p>
-        My PhD with Andrew Strominger was on flat space holography, which aims to
-        extend our best model of quantum gravity to spacetimes like our own
-        universe. My main result linked black hole spacetimes to states in a
-        two-dimensional conformal field theory, so that well-understood CFT
-        techniques can be used to study how quantum gravity modifies black holes.
+        I now apply this approach to emerging challenges in AI safety. In
+        Hidenori Tanaka's Physics of Intelligence Group, I use ideas from
+        statistical physics, such as effective theories and coarse-graining, to
+        study how properties of individual agents and communication protocols
+        shape group-level behaviour. I'm especially interested in how to prevent
+        premature consensus or polarization, how to make groups robust to
+        adversarial or misaligned agents, and how to build predictive theory
+        that anticipates AI safety risks. One example is an
+        <a href="https://arxiv.org/abs/2610.12436">ecological theory of self-replication risks</a>
+        for groups of AI agents. In this theory, collaboration between agents
+        can create a critical population size above which unchecked growth can
+        occur, even without improvements in individual-agent capability.
       </p>
     </div>
   </div>
@@ -57,24 +48,34 @@ summary: >-
     <h2>Publications</h2>
     <div class="body">
       <div class="pub">
+        <p class="pub-title">Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff</p>
+        <p class="pub-meta">E. Crawley, H. Tanaka &middot; Preprint (2026)</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2610.12436">arXiv</a></p>
+      </div>
+      <div class="pub">
         <p class="pub-title">Fundamental Scaling Constraints for Equilibrium Molecular Computing</p>
         <p class="pub-meta">E. Crawley, Q.-Z. Zhu, M. P. Brenner &middot; <em>Physical Review E</em> 114, 025403 (2026)</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2509.20526">arXiv</a></p>
       </div>
       <div class="pub">
         <p class="pub-title">Chiral Soft Algebras for N = 2 Gauge Theory</p>
         <p class="pub-meta">E. Crawley, A. Strominger, A. Tropper &middot; <em>Classical and Quantum Gravity</em> 42, 095006 (2025)</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2407.16752">arXiv</a></p>
       </div>
       <div class="pub">
         <p class="pub-title">Self-Dual Black Holes in Celestial Holography</p>
         <p class="pub-meta">E. Crawley, A. Guevara, E. Himwich, A. Strominger &middot; <em>Journal of High Energy Physics</em> 09 (2023) 109</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2302.06661">arXiv</a></p>
       </div>
       <div class="pub">
         <p class="pub-title">Black Holes in Klein Space</p>
         <p class="pub-meta">E. Crawley, A. Guevara, N. Miller, A. Strominger &middot; <em>Journal of High Energy Physics</em> 10 (2022) 135</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2112.03954">arXiv</a></p>
       </div>
       <div class="pub">
         <p class="pub-title">State-Operator Correspondence in Celestial Conformal Field Theory</p>
         <p class="pub-meta">E. Crawley, N. Miller, S. A. Narayanan, A. Strominger &middot; <em>Journal of High Energy Physics</em> 09 (2021) 132</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2105.00331">arXiv</a></p>
       </div>
       <div class="pub">
         <p class="pub-title">Maximizing Time Delays for Toy Models of Quantum Scattering</p>

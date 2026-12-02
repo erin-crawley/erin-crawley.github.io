@@ -1,7 +1,6 @@
 ---
 layout: page
 title: "CV"
-subtitle: "Erin Crawley · Cambridge, Massachusetts"
 permalink: /cv/
 ---
 
@@ -51,13 +50,6 @@ permalink: /cv/
     <li>Developing differentiable simulation frameworks in JAX-MD and LAMMPS to optimize self-assembly protocols for programmable matter systems (DNA, colloids, crystals).</li>
     <li>Discovering optimal minimal control protocols that drive molecular systems to a target configuration.</li>
     <li>Establishing fundamental thermodynamic scaling constraints on equilibrium molecular computing, identifying physical limits on the computational capacity of self-assembling systems.</li>
-  </ul>
-</div>
-<div class="cv-entry cv-sub">
-  <div class="cv-line"><span class="cv-project">Project: Evaluating AI-Assisted Education</span><span class="cv-date">08/2025 – 08/2026</span></div>
-  <ul>
-    <li>Building systematic evaluation frameworks to assess pedagogical effectiveness of frontier AI models (Gemini, ChatGPT, Claude) as tutors across upper-level college courses.</li>
-    <li>Collaborating with instructors to define rubrics to assess correctness and pedagogy of LLM responses.</li>
   </ul>
 </div>
 <div class="cv-entry">
@@ -167,19 +159,22 @@ permalink: /cv/
 <h2>Publications and Preprints</h2>
 
 <div class="cv-entry">
-  <p class="cv-cite"><strong>E. Crawley</strong>, Q.-Z. Zhu, M. P. Brenner, <em>Fundamental Scaling Constraints for Equilibrium Molecular Computing</em>. Physical Review E 114 (2), 025403 (2026).</p>
+  <p class="cv-cite"><strong>E. Crawley</strong>, H. Tanaka, <em>Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff</em>. arXiv preprint (2026). <a href="https://arxiv.org/abs/2610.12436">arXiv:2610.12436</a></p>
 </div>
 <div class="cv-entry">
-  <p class="cv-cite"><strong>E. Crawley</strong>, A. Strominger, A. Tropper, <em>Chiral Soft Algebras for N=2 Gauge Theory</em>. Class. Quantum Grav. (2025) <strong>42</strong> 095006.</p>
+  <p class="cv-cite"><strong>E. Crawley</strong>, Q.-Z. Zhu, M. P. Brenner, <em>Fundamental Scaling Constraints for Equilibrium Molecular Computing</em>. Physical Review E 114 (2), 025403 (2026). <a href="https://arxiv.org/abs/2509.20526">arXiv:2509.20526</a></p>
 </div>
 <div class="cv-entry">
-  <p class="cv-cite"><strong>E. Crawley</strong>, A. Guevara, E. Himwich, A. Strominger, <em>Self-Dual Black Holes in Celestial Holography</em>. Journal of High Energy Physics 09 (2023) 109.</p>
+  <p class="cv-cite"><strong>E. Crawley</strong>, A. Strominger, A. Tropper, <em>Chiral Soft Algebras for N=2 Gauge Theory</em>. Class. Quantum Grav. (2025) <strong>42</strong> 095006. <a href="https://arxiv.org/abs/2407.16752">arXiv:2407.16752</a></p>
 </div>
 <div class="cv-entry">
-  <p class="cv-cite"><strong>E. Crawley</strong>, A. Guevara, N. Miller, A. Strominger, <em>Black Holes in Klein Space</em>. Journal of High Energy Physics 10 (2022) 135.</p>
+  <p class="cv-cite"><strong>E. Crawley</strong>, A. Guevara, E. Himwich, A. Strominger, <em>Self-Dual Black Holes in Celestial Holography</em>. Journal of High Energy Physics 09 (2023) 109. <a href="https://arxiv.org/abs/2302.06661">arXiv:2302.06661</a></p>
 </div>
 <div class="cv-entry">
-  <p class="cv-cite"><strong>E. Crawley</strong>, N. Miller, S. A. Narayanan, A. Strominger, <em>State-Operator Correspondence in Celestial Conformal Field Theory</em>. Journal of High Energy Physics 09 (2021) 132.</p>
+  <p class="cv-cite"><strong>E. Crawley</strong>, A. Guevara, N. Miller, A. Strominger, <em>Black Holes in Klein Space</em>. Journal of High Energy Physics 10 (2022) 135. <a href="https://arxiv.org/abs/2112.03954">arXiv:2112.03954</a></p>
+</div>
+<div class="cv-entry">
+  <p class="cv-cite"><strong>E. Crawley</strong>, N. Miller, S. A. Narayanan, A. Strominger, <em>State-Operator Correspondence in Celestial Conformal Field Theory</em>. Journal of High Energy Physics 09 (2021) 132. <a href="https://arxiv.org/abs/2105.00331">arXiv:2105.00331</a></p>
 </div>
 <div class="cv-entry">
   <p class="cv-cite"><strong>E. Crawley</strong>, <em>Maximizing Time Delays for Toy Models of Quantum Scattering</em>. <a href="https://arxiv.org/abs/1812.04623">arXiv:1812.04623</a> (2018).</p>
@@ -188,6 +183,9 @@ permalink: /cv/
 <h2>Presentations</h2>
 
 <h3>Invited Talks</h3>
+<div class="cv-entry">
+  <div class="cv-line"><span>Population dynamics of multi-agent AI systems: collaboration produces a population threshold for growth. <em>MIT PLS</em></span><span class="cv-date">11/2026</span></div>
+</div>
 <div class="cv-entry">
   <div class="cv-line"><span>Out-of-Equilibrium Molecular Computing with Patchy Particles. <em>Foundations of Nanoscience 2025</em></span><span class="cv-date">05/2025</span></div>
 </div>
@@ -222,7 +220,6 @@ permalink: /cv/
 
 <div class="cv-entry">
   <p class="cv-cite"><em>Computing:</em> Python (numpy, scipy, pandas, sklearn, JAX, PyTorch), molecular dynamics (LAMMPS, JAX-MD), HPC, Mathematica.</p>
-  <p class="cv-cite"><em>Software:</em> LaTeX, Microsoft Office (Word, Excel, PowerPoint), Adobe Creative Suite.</p>
   <p class="cv-cite"><em>Communication:</em> Public speaking, curriculum creation, science writing (lay/technical), grant writing.</p>
   <p class="cv-cite"><em>Languages:</em> French (basic proficiency).</p>
 </div>
