@@ -480,6 +480,13 @@ h1, h2, h3 {
   max-width: var(--measure);
   margin: 0 auto;
   padding: 0 1.75rem;
+  /* Links left, copyright right on one line; on narrow screens the
+     copyright wraps onto its own line below, left-aligned. */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
 }
 
 /* --- responsive ----------------------------------------------------------- */
