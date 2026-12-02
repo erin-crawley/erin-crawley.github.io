@@ -3,11 +3,13 @@ layout: default
 ---
 <section class="hero">
   <div class="wrapper">
-    {%- if site.author.photo -%}
-    <img class="portrait reveal" src="{{ site.author.photo | relative_url }}"
-         alt="{{ site.author.name }}" width="112" height="112">
-    {%- endif -%}
-    <h1 class="name reveal reveal-1">{{ site.author.name }}</h1>
+    <div class="identity">
+      {%- if site.author.photo -%}
+      <img class="portrait reveal" src="{{ site.author.photo | relative_url }}"
+           alt="{{ site.author.name }}" width="144" height="144">
+      {%- endif -%}
+      <h1 class="name reveal reveal-1">{{ site.author.name }}</h1>
+    </div>
 
     {%- comment -%}
       The introduction lives in index.md's front matter (`lead` and `summary`)
@@ -25,3 +27,33 @@ layout: default
 <main class="home-content">
   {{ content }}
 </main>
+
+{%- comment -%}
+  The hero already shows the name, so the header wordmark stays hidden until
+  the About section reaches the top of the screen, then fades in. Without
+  JavaScript the wordmark simply stays visible.
+{%- endcomment -%}
+<script>
+  (function () {
+    var header = document.querySelector('.site-header');
+    var about = document.getElementById('about');
+    if (!header || !about) return;
+
+    // About's top sits ~5rem below the viewport top after a nav-link jump
+    // (scroll-padding-top), so treat anything within ~6rem as "on About".
+    var threshold = parseFloat(getComputedStyle(document.documentElement).fontSize) * 6;
+    var ticking = false;
+
+    function update() {
+      ticking = false;
+      var show = about.getBoundingClientRect().top <= threshold;
+      header.classList.toggle('wordmark-hidden', !show);
+    }
+
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>

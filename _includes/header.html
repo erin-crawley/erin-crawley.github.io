@@ -1,5 +1,5 @@
 <header class="site-header">
-  <div class="header-inner">
+  <div class="header-inner{% if page.url == "/" %} header-inner--wide{% endif %}">
     <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
 
     {%- if site.data.navigation.main and site.data.navigation.main.size > 0 -%}
