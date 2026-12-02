@@ -2,7 +2,7 @@
 
 title:       "Erin Crawley"
 tagline:     "Postdoctoral Researcher"
-description: "Erin Crawley is a postdoctoral researcher in physics at Harvard University in Cambridge, Massachusetts."
+description: "Erin Crawley is a postdoctoral researcher at Harvard / NTT Research working on theory-based approaches to AI safety."
 url:         "https://erin-crawley.github.io"
 baseurl:     ""
 lang:        "en-US"
@@ -10,7 +10,7 @@ lang:        "en-US"
 author:
   name:        "Erin Crawley"
   role:        "Postdoctoral Researcher"
-  affiliation: "Harvard University"
+  affiliation: "Harvard / NTT Research"
   location:    "Cambridge, Massachusetts"
   photo:       "/images/erin-crawley.jpg"
 
